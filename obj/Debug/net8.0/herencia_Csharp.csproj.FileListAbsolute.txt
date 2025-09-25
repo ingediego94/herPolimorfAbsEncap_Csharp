@@ -1,0 +1,14 @@
+/home/diego-v/Documents/diego_dev/herencia_Csharp/bin/Debug/net8.0/herencia_Csharp
+/home/diego-v/Documents/diego_dev/herencia_Csharp/bin/Debug/net8.0/herencia_Csharp.deps.json
+/home/diego-v/Documents/diego_dev/herencia_Csharp/bin/Debug/net8.0/herencia_Csharp.runtimeconfig.json
+/home/diego-v/Documents/diego_dev/herencia_Csharp/bin/Debug/net8.0/herencia_Csharp.dll
+/home/diego-v/Documents/diego_dev/herencia_Csharp/bin/Debug/net8.0/herencia_Csharp.pdb
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.AssemblyInfoInputs.cache
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.AssemblyInfo.cs
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.csproj.CoreCompileInputs.cache
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.dll
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/refint/herencia_Csharp.dll
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.pdb
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/herencia_Csharp.genruntimeconfig.cache
+/home/diego-v/Documents/diego_dev/herencia_Csharp/obj/Debug/net8.0/ref/herencia_Csharp.dll
